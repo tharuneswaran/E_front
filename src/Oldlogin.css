@@ -1,0 +1,36 @@
+.forget{
+    font-size: 12px;
+    color: red;
+    text-decoration: none;
+
+}
+.forget:hover{
+    color: blue;
+    text-decoration: underline;
+    font-size: large;
+    
+}
+.but{
+    color:white;
+    border: none;
+    background-color: black;
+    border-radius: 15px;
+    
+}
+.but:hover{
+    background-color: blue;
+    font-size: large;
+}
+.for{
+    border: 1px solid plum;
+    border-style: groove;
+    width: 40%;
+    height: 20vh;
+    flex-direction: column;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    background-color: bisque;
+}
+.for:hover{
+    background-color: darkseagreen;
+}

@@ -1,0 +1,55 @@
+.booking-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  background-color: #f4f6f8;
+}
+
+.form-section {
+  background: white;
+  padding: 25px;
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin: 15px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.vip-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+.ticket-summary {
+  padding: 25px;
+  width: 320px;
+  text-align: center;
+  border-radius: 10px;
+  background: white;
+  transition: 0.3s ease;
+}
+.regular-border {
+  border: 2px solid #333;
+}
+.golden-border {
+  border: 3px solid gold;
+
+  background: linear-gradient(135deg, #fff8dc, #fffacd);
+}
+
+.vip-badge {
+  margin-top: 10px;
+  font-weight: bold;
+  color: goldenrod;
+}

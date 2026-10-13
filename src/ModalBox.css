@@ -1,0 +1,17 @@
+.modal{
+    display:inline-table;
+    width: 50%;
+    font-size:18px;
+    font-family: fantasy;
+    margin-left: 30%;
+    border:slateblue;
+    border-radius: 30px;
+   border: 1px salmon;
+    background-color: burlywood;
+    padding: 8px;
+    font-style: italic;
+    color:blue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+padding-left: 100px;
+
+}

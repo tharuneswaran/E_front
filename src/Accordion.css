@@ -1,0 +1,9 @@
+.head{
+    width: 100%;
+    border: 1px salmon;
+    background-color: burlywood;
+    padding: 8px;
+    font-style: italic;
+    color: red;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}

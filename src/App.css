@@ -1,0 +1,583 @@
+/* App.css - Clean & Modern Styling for Student Management App */
+
+:root {
+  --bg-color-light: #f4f6fb;
+  --text-color-light: #1e293b;
+  --card-bg-light: #ffffff;
+  --border-light: #e2e8f0;
+  
+  --bg-color-dark: #0f172a;
+  --text-color-dark: #f8fafc;
+  --card-bg-dark: #1e293b;
+  --border-dark: #334155;
+
+  --primary-color: #3b82f6;
+  --primary-hover: #2563eb;
+  --danger-color: #ef4444;
+  --danger-hover: #dc2626;
+  --secondary-color: #64748b;
+  --secondary-hover: #475569;
+  --success-color: #10b981;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 2rem 1.5rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light Theme Styling */
+.app-container.light-mode {
+  background-color: var(--bg-color-light);
+  color: var(--text-color-light);
+}
+
+.app-container.light-mode .card {
+  background-color: var(--card-bg-light);
+  border: 1px solid var(--border-light);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Dark Theme Styling */
+.app-container.dark-mode {
+  background-color: var(--bg-color-dark);
+  color: var(--text-color-dark);
+}
+
+.app-container.dark-mode .card {
+  background-color: var(--card-bg-dark);
+  border: 1px solid var(--border-dark);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.content-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Header */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--border-light);
+}
+
+.app-container.dark-mode .app-header {
+  border-bottom-color: var(--border-dark);
+}
+
+.app-header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  margin-top: 0.25rem;
+}
+
+.theme-toggle-btn {
+  background: transparent;
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: auto;
+}
+
+.theme-toggle-btn:hover {
+  background: var(--primary-color);
+  color: white;
+}
+
+/* Base Card Style */
+.card {
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Grid Layouts */
+.top-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .top-grid, .main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Counter Component */
+.counter-card {
+  text-align: center;
+}
+
+.counter-card h2, .accordion-card h2, .form-card h2, .list-header h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+
+}
+
+.counter-display {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  margin: 1rem 0;
+}
+
+.counter-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+/* Accordion Component */
+.accordion-item {
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.app-container.dark-mode .accordion-item {
+  border-color: var(--border-dark);
+}
+
+.accordion-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: rgba(59, 130, 246, 0.08);
+  border: none;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+.accordion-header:hover {
+  background: rgba(59, 130, 246, 0.15);
+}
+
+.accordion-icon {
+  font-size: 0.8rem;
+  color: var(--primary-color);
+}
+
+.accordion-content {
+  padding: 1rem;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.app-container.dark-mode .accordion-content {
+  border-top-color: var(--border-dark);
+}
+
+/* Form Section */
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-light);
+  background-color: inherit;
+  color: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.app-container.dark-mode input[type="text"],
+.app-container.dark-mode input[type="number"] {
+  border-color: var(--border-dark);
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+input:focus {
+  border-color: var(--primary-color) !important;
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+}
+
+.btn-danger {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: var(--danger-hover);
+}
+
+.btn-secondary {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: var(--secondary-hover);
+}
+
+.btn-increment {
+  background-color: var(--success-color);
+  color: white;
+  min-width: 50px;
+}
+
+.btn-decrement {
+  background-color: #f59e0b;
+  color: white;
+  min-width: 50px;
+}
+
+.btn-reset {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+/* Student List Section */
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.filter-btn {
+  background: transparent;
+  border: 1.5px solid var(--primary-color);
+  color: var(--primary-color);
+  font-size: 0.85rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+}
+
+.filter-btn.active {
+  background: var(--primary-color);
+  color: white;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.student-card {
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.app-container.dark-mode .student-card {
+  border-color: var(--border-dark);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.student-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.student-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 12px;
+  width: fit-content;
+}
+
+.course-badge {
+  background-color: rgba(59, 130, 246, 0.15);
+  color: var(--primary-color);
+}
+
+.age-badge.adult {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: var(--success-color);
+}
+
+.age-badge.minor {
+  background-color: rgba(245, 158, 11, 0.15);
+  color: #d97706;
+}
+
+.delete-btn {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.8rem;
+  align-self: flex-end;
+  width: 100%;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  opacity: 0.7;
+}
+
+/* Modal Overlay & Dialog */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.modal-content {
+  background-color: var(--card-bg-light);
+  color: var(--text-color-light);
+  border-radius: 12px;
+  width: 90%;
+  max-width: 420px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+  animation: scaleUp 0.2s ease-out;
+}
+
+.app-container.dark-mode .modal-content {
+  background-color: var(--card-bg-dark);
+  color: var(--text-color-dark);
+  border: 1px solid var(--border-dark);
+}
+
+.modal-header h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: var(--danger-color);
+}
+
+.modal-body {
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.modal-subtext {
+  font-size: 0.85rem;
+  opacity: 0.7;
+  margin-top: 0.25rem;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+.modal-actions .btn {
+  width: auto;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleUp {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fc;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Main portfolio layout */
+div {
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  background-color: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+h2 {
+  color:black;
+  margin-bottom: 15px;
+}
+
+h3 {
+  color:#dc2626;
+  margin-bottom: 10px;
+}
+
+/* Navigation bar */
+nav {
+  background-color:aquamarine;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color:#0f172a;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* Page content */
+p {
+  margin-bottom: 15px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin-bottom: 25px;
+}
+
+/* Common sections and forms */
+section,
+form {
+  background-color: white;
+  max-width: 800px;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Buttons */
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Input fields */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+}
+
+/* Links */
+a {
+  transition: color 0.3s;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  section,
+  form {
+    margin: 15px;
+    padding: 18px;
+  }
+}

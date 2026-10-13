@@ -1,0 +1,18 @@
+.btn_counter{
+    height: 60px;
+    width: 30%;
+
+}
+.counter1{
+    width: 500%;
+}
+.box-dark{
+    width: 40%;
+    height: 40hv;
+    background-color: black;
+}
+.box-white{
+    width: 40%;
+    height: 40vh;
+    background-color: aliceblue;
+}

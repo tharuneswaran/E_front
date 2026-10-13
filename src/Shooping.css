@@ -1,0 +1,24 @@
+.count_app{
+    background-color: bisque;
+    padding: 50px;
+    border-radius: 2px;
+    text-align: center;
+    
+}
+.count_val{
+    margin-bottom: 2px;
+    color: black;
+    font-size: large;
+    font-weight: 100;
+    margin: 20px;
+    background-color: aquamarine;
+    text-align: center;
+}
+.but_grp{
+      background-color:coral;
+    text-align: center;
+    font-size: large;
+}
+.but_inc{
+         margin-right: 40px;
+}

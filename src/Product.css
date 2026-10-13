@@ -1,0 +1,54 @@
+
+.productList {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.containerCard {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 260px;
+  gap: 12px;
+}
+
+.imageShoe {
+  width: 260px;
+  height: 300px;
+  object-fit: contain;
+  background-color: white;
+  border-radius: 20px;
+}
+
+.headingShoe {
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.priceContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.priceShoe {
+  font-size: 22px;
+}
+
+.strikeShoe {
+  color: gray;
+}
+
+.buttonShoe {
+  width: 100%;
+  padding: 14px;
+  background-color: black;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
