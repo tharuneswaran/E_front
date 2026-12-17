@@ -1,0 +1,109 @@
+/* Full screen container to center the login box horizontally and vertically */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2f3 0%, #8e9eab 100%);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Centered login card box */
+.login-card {
+  background: #ffffff;
+  padding: 35px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Heading title */
+.login-title {
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+/* Form layout */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Form group for label and input */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  text-align: left;
+}
+
+/* Field labels */
+.form-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+/* Input fields */
+.form-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #dcdfe6;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input:focus {
+  border-color: #3182ce;
+  box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.2);
+}
+
+/* Login submit button */
+.login-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  background-color: #3182ce;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.login-btn:hover {
+  background-color: #2b6cb0;
+}
+
+.login-btn:active {
+  transform: scale(0.98);
+}
+
+/* Status message */
+.login-message {
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.login-message.success {
+  color: #2e7d32;
+}
+
+.login-message.error {
+  color: #d32f2f;
+}

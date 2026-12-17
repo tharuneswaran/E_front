@@ -1,0 +1,51 @@
+.main-heading {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.search-section {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.search-section input {
+  padding: 8px 12px;
+  width: 240px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.orders-list {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.order-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.order-details,
+.tracking-details {
+  flex: 1;
+  min-width: 250px;
+}
+
+.product-image {
+  width: 140px;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.no-order {
+  text-align: center;
+  color: #666;
+}

@@ -1,0 +1,15 @@
+.log {
+  display: flex;
+  
+  
+}
+.btn{
+    margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  background-color:blue;
+  border: none;
+  color: aliceblue;
+  border-radius: 8px;
+  font-size: 16px
+}

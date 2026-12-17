@@ -1,32 +1,37 @@
-import React from "react";
-import {  Routes, Route } from "react-router";
-import "./App.css";
-
-import Layout_Task from "./Task/Layout_Task";
-import Home_Task from "./Task/Home_Task";
-import About_Task from "./Task/About_Task";
-import Skills_Task from "./Task/Skills_Task";
-import Projects_Task from "./Task/Projects_Task";
-import Contact_Task from "./Task/Contact_Task";
-import Login_Task from "./Task/Login_Task";
-import Accordian_Task from "./Task/Accordian_Task";
-
+import './App.css';
+import Order from './Order.js';
+import { Route, Routes, Link } from 'react-router';
+import Adder from './Adder.js';
+import UserPage from './Page User.js';
 function App() {
+  //   const [data, setData] = useState([]);
+  // useEffect(() => {
+  //     axios.get('https://jsonplaceholder.typicode.com/users')
+  //         .then((res) => {
+  //             setData(res.data);
+  //         })
+  // }, []);
+
+
+
+
   return (
-   
+    <div>
+      <nav>
+        <Link to="/">Home</Link> | <Link to="/order">Order</Link> | <Link to="/user">User</Link>
+      </nav>
+
       <Routes>
-        <Route path="/" element={<Layout_Task />}>
-          <Route index element={<Home_Task />} />
-          <Route path="about" element={<About_Task />} />
-          <Route path="skills" element={<Skills_Task />} />
-          <Route path="projects" element={<Projects_Task />} />
-          <Route path="contact" element={<Contact_Task />} />
-          <Route path="Login" element={<Login_Task />} />
-          <Route path="Accordian" element={<Accordian_Task />} />
-        </Route>
+        <Route path="/" element={<Adder />} />
+        <Route path="/order" element={<Order />} />
+
+        <Route path="/user" element={<UserPage />} />
       </Routes>
 
+    </div>
   );
 }
+
+
 
 export default App;
